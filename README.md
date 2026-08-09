@@ -50,4 +50,5 @@ Java, C/C++, Python (Basic)
 ## 📫 Connect with me
 
 - LinkedIn: https://linkedin.com/in/sewwandi-vidanagama-5b49a6331  
-- Email: sewwandividanagama@gmail.com  
+- Email: sewwandividanagama@gmail.com
+- Portfolio: https://www.figma.com/proto/jGgX9cme7CKQIiHASLTMhN/Untitled?node-id=5-4&t=D3IHVnZ8dCopHD3D-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
