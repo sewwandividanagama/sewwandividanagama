@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Sewwandi 👋
 
-<!--
-**sewwandividanagama/sewwandividanagama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Undergraduate at University of Ruhuna  
+💻 UI/UX Designer & Front-End Developer  
+🌱 Currently learning: Advanced UI/UX & JavaScript  
+🚀 Passionate about building real-world applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**UI/UX Design:**  
+Figma, Canva, Adobe Photoshop, Adobe Illustrator  
+
+**Frontend Development:**  
+HTML, CSS, JavaScript, Bootstrap  
+
+**Backend & Database:**  
+PHP, MySQL, Firebase  
+
+**Programming Languages:**  
+Java, C/C++, Python (Basic)  
+
+---
+
+## 📌 Projects
+
+### 🛒 NeuroCart – E-Commerce System
+- Responsive web application with modern UI  
+- Features: cart, wishlist, admin dashboard  
+
+### 💊 Online Pharmacy Management System
+- Multi-user system with prescription upload  
+- Designed responsive UI and workflows  
+
+### 📱 NoteNest – Android App
+- Smart note-taking app with Firebase  
+- Clean and user-friendly interface  
+
+---
+
+## 🎯 Goals
+
+- Become a skilled UI/UX Designer  
+- Build real-world software solutions  
+- Get a Software Engineering / UIUX Internship  
+
+---
+
+## 📫 Connect with me
+
+- LinkedIn: https://linkedin.com/in/sewwandi-vidanagama-5b49a6331  
+- Email: sewwandividanagama@gmail.com  
